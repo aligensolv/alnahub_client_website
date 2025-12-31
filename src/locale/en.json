@@ -1,0 +1,41 @@
+{
+    "invalid_input": "Invalid Input",
+    "enter_valid_phone": "Please enter a valid phone number",
+    "error": "Error",
+    "login_successful": "Login Successful",
+    "you_have_logged": "Successfully logged in",
+    "session_expire_time": "Your session will expire in 3 minutes.",
+    "update": "Update",
+    "enter_phone": "Enter phone",
+
+    "order_sent_success": "Thank you, your request has been sent for approval.",
+    "gifts_send_success": "Gifts sent successfully",
+    "featured_products": "Featured Products",
+
+    "gift_requested": "Gift requested",
+    "get_free_gift": "Get Free Gift",
+    "select_product": "Select Product",
+    "quantity": "Quantity",
+    "enter_quantity": "Please enter the quantity",
+    "free_gift_counter": "There are {{available_free_gifts}} free {{product_name}}",
+    "select_product_first": "Please select a product first",
+    "phone_number": "Phone number",
+    "get_gift": "Get Gift",
+    "confirmation": "Confirmation",
+
+    "gift_sent_successfully": "Gift has been sent",
+    "send_gift_to_friend": "Send Gift to Friend",
+    "please_select_product": "Please select a product",
+    "enter_friend_phones": "Please enter your friend's phone number",
+    "add_phone_number": "Add Phone Number",
+    "clear": "Clear",
+
+    "enter_your_phone": "Enter your phone number",
+    "send_to_system": "Send to System",
+    "breakfast_sub": "Breakfast/lunch Subscription",
+    "soon": "Soon",
+    "get_free_coffee": "Get free coffee",
+    "surprise_friend": "Surprises friend",
+
+    "developed_by": "Developed by Gensolv"
+}

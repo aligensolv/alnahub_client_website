@@ -1,0 +1,50 @@
+.update-data-container {
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: #fff;
+    padding: 40px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    text-align: start;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.phone-input {
+    flex-grow: 1;
+    margin-right: 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.phone-input:focus {
+    border-color: #40a9ff;
+    box-shadow: 0 0 8px rgba(24, 144, 255, 0.2);
+}
+
+.update-button {
+    background: #0d1b2a;
+    border: none;
+    border-radius: 8px;
+    padding: 0 16px;
+    transition: all 0.3s ease;
+}
+
+.update-button:hover {
+    background: linear-gradient(45deg, #40a9ff, #1890ff);
+}
+
+.update-button:focus {
+    background: linear-gradient(45deg, #40a9ff, #1890ff);
+    box-shadow: 0 0 8px rgba(24, 144, 255, 0.2);
+}

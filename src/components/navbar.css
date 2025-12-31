@@ -1,0 +1,60 @@
+/* Navbar.css */
+
+:root {
+    --primary-color: #0d1b2a;
+    --secondary-color: #fff;
+    --danger-color: #ff4d4f;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    background-color: var(--primary-color);
+    padding: 10px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand {
+    color: var(--secondary-color);
+    font-size: 1.75rem;
+    font-weight: 600;
+    font-family: var(--font-family);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+}
+
+.menu-button {
+    color: var(--secondary-color);
+    border: none;
+    font-size: 1.5rem;
+    background: transparent;
+    transition: color 0.3s ease;
+}
+
+.menu-button:hover {
+    color: var(--danger-color);
+}
+
+@media (max-width: 768px) {
+    .navbar-container {
+        flex-direction: column;
+    }
+
+    .navbar-actions {
+        margin-top: 10px;
+    }
+}

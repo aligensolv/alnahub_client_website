@@ -1,0 +1,33 @@
+/* Add to CSS file if necessary for additional styles */
+
+/* Example of global style overrides if needed */
+:root {
+    --primary-color: #1890ff;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+.ant-btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.ant-btn-primary:hover, .ant-btn-primary:focus {
+    background-color: darken(var(--primary-color), 10%);
+    border-color: darken(var(--primary-color), 10%);
+}
+
+.ant-select-selector {
+    border-radius: 8px !important;
+}
+
+.ant-input {
+    border-radius: 8px !important;
+}
+
+.ant-card {
+    border-radius: 12px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1) !important;
+}

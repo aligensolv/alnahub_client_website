@@ -1,0 +1,41 @@
+{
+    "invalid_input": "Ugyldig Inndata",
+    "enter_valid_phone": "Vennligst skriv inn et gyldig telefonnummer",
+    "error": "Feil",
+    "login_successful": "Innlogging Vellykket",
+    "you_have_logged": "Vellykket",
+    "session_expire_time": "Økten din utløper om 3 minutter.",
+    "update": "Oppdater",
+    "enter_phone": "Skriv inn telefonnummer",
+
+    "order_sent_success": "Takk, din forespørsel er sendt til godkjenning.",
+    "gifts_send_success": "Gaver sendt vellykket",
+    "featured_products": "Utvalgte Produkter",
+
+    "gift_requested": "Gave forespørsel",
+    "get_free_gift": "Få Gratis Gave",
+    "select_product": "Velg Produkt",
+    "quantity": "Antall",
+    "enter_quantity": "Vennligst skriv inn antallet",
+    "free_gift_counter": "Det er {{available_free_gifts}} gratis {{product_name}}",
+    "select_product_first": "Velg produkt først",
+    "phone_number": "Telefonnummer",
+    "get_gift": "Få Gave",
+    "confirmation": "Bekreftelse",
+
+    "gift_sent_successfully": "Gave er sendt",
+    "send_gift_to_friend": "Send Gave til Venn",
+    "please_select_product": "Vennligst velg et produkt",
+    "enter_friend_phones": "Vennligst skriv inn vennens telefonnummer",
+    "add_phone_number": "Legg til telefonnummer",
+    "clear": "Fjern",
+
+    "enter_your_phone": "Skrive inn telefon nummere ditt",
+    "send_to_system": "kaffe på vent",
+    "breakfast_sub": "Frokost/lunsj Abonnement",
+    "soon": "Snart",
+    "get_free_coffee": "Kaffe på vent",
+    "surprise_friend": "Overrask en venn",
+
+    "developed_by": "Utviklet Av GenSolv"
+}
